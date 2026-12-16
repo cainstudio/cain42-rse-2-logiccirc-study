@@ -1,0 +1,3 @@
+440 tasks as RSE-2 scored them
+smallest, ties at random              12.1%
+smallest, every tie broken right      27.0%

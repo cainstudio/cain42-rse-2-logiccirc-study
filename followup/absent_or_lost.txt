@@ -1,0 +1,10 @@
+224 distinct tasks (each hand-written one counted once)
+search                  budget  slots   fits  correct in pool  chosen first  chosen smallest  different functions  ops/task
+bottom-up                 3000      8  74.6%             8.9%          6.2%             5.8%                  1.8      1601
+bottom-up                 3000     64  74.6%             8.9%          6.2%             5.8%                  2.0      1684
+bottom-up                30000     64 100.0%            61.6%          8.5%            15.6%                  5.6      9214
+bottom-up               300000    256 100.0%            79.9%          8.5%            15.6%                 24.1     53079
+meet in the middle        3000      8  61.6%             6.7%          5.8%             5.8%                  2.0      2936
+meet in the middle        3000     64  61.6%             6.7%          5.8%             5.8%                  2.3      3000
+meet in the middle       30000     64  74.6%            12.5%          6.2%             5.8%                  3.3     27353
+meet in the middle      300000    256  99.6%            30.8%          9.8%             6.2%                  8.7    293546

@@ -7,7 +7,9 @@ External verification of CAIN-42: [Amanda](https://github.com/cainstudio/cain-42
 ## Result, 16 December 2026: negative, and now explained
 RSE-2 tried to break a known wall: CAIN-42's engines solve only about 9% of LogicCirc, a set of small logic-circuit puzzles. It tested a new search and a new way of choosing between candidate answers. **Neither solved more tasks.**
 
-A follow-up found the reason. Each puzzle shows 8 of the 16 rows of a truth table, so **256 different circuits fit every puzzle perfectly**. Even a perfect, unlimited search that picks a smallest fitting circuit solves only **12.1%**. The wall is missing information, not weak search.
+A follow-up looked for the reason. Each puzzle shows 8 of the 16 rows of a truth table, so **256 different circuits fit every puzzle perfectly**. With ten times the search budget, the right circuit is among the candidates in **62%** of puzzles, but simple rules pick it in only 9% to 16%. So the harder part is choosing between circuits that all fit.
+
+> **Correction, 16 December 2026 (v1.0.1).** The first version of this page said that even a perfect search would solve only 12.1%, and that the wall was not search. That was wrong. 12.1% assumes ties between equally small circuits are broken at random. With every tie broken correctly, a smallest-circuit rule could reach 27%, and other rules could go higher. A bigger search also does help to *find* the right circuit. RSE-2's own results are unchanged.
 
 ## RSE-2: ten seeds (141-150)
 | Version | Right | Wrong | No answer |
@@ -27,13 +29,24 @@ A follow-up found the reason. Each puzzle shows 8 of the 16 rows of a truth tabl
 - **H4, the gains carry over to grids:** it got worse (-3.2 points, p = 0.004).
 - **Generations:** nothing worth passing on was found, so no second generation was run.
 
-## Follow-up: the exact ceiling
+## Follow-up: where the right circuits go
 There are only 65,536 functions of four inputs, so the smallest circuit for each one can be computed exactly.
 
 | On RSE-2's 440 tasks | Right |
 |---|---:|
 | RSE-2 baseline | 9.3% |
-| **Perfect search, pick a smallest fitting circuit** | **12.1%** |
+| Perfect search, pick a smallest fitting circuit, ties at random | 12.1% |
+| The same, if every tie were broken correctly (upper bound for this rule) | 27% |
+
+**Absent, or found and lost?** On the 224 distinct tasks ([data](followup/absent_or_lost.txt)):
+
+| RSE-2's bottom-up search | Right circuit among the candidates | First one picked is right | Smallest one is right |
+|---|---:|---:|---:|
+| 3,000 operations (RSE-2's budget) | 8.9% | 6.2% | 5.8% |
+| 30,000 operations | 61.6% | 8.5% | 15.6% |
+| 300,000 operations | 79.9% | 8.5% | 15.6% |
+
+At RSE-2's budget the right circuit is mostly never found. With more search it is mostly found and then not chosen.
 
 In 73% of tasks, at least one wrong circuit is smaller than the true one. So an evaluator that sees only circuit size and the rows shown has little to go on.
 
@@ -44,7 +57,7 @@ In 73% of tasks, at least one wrong circuit is smaller than the true one. So an 
 2. **"Fewer wrong answers" is not better judgement.** RSE-2's report calls H1b supported. That test was not in the plan, and the new search mainly answered fewer tasks (62% against 81%) and got no more right.
 3. **The plan and the run differ.** The plan said the new evaluator would be tested on grids. The runner tested a simple smallest-program rule there instead.
 4. **The tasks are not all different.** The same 24 hand-written puzzles appear in all ten seeds, in both domains, so the seeds are not fully independent and the p-values are too confident.
-5. **12.1% is the ceiling for a smallest-circuit rule,** not for every rule. One that already knew which circuits people tend to write could do better.
+5. **Neither 12.1% nor 27% is a ceiling for every rule.** Both describe picking a smallest circuit.
 6. The table of all functions works only because there are four inputs.
 7. A code comment in `domains.py` says 9 rows are shown. The code shows 8.
 8. RSE-2 refers to an earlier pilot, RSE-1, that has not been published.
