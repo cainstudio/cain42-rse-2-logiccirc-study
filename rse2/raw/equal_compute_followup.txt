@@ -1,0 +1,11 @@
+141 solved 1 wrong 18 ops 63294
+142 solved 1 wrong 16 ops 64647
+143 solved 1 wrong 21 ops 66000
+144 solved 1 wrong 17 ops 66000
+145 solved 1 wrong 19 ops 66000
+146 solved 1 wrong 22 ops 66000
+147 solved 1 wrong 18 ops 64647
+148 solved 1 wrong 17 ops 64647
+149 solved 1 wrong 17 ops 66000
+150 solved 1 wrong 14 ops 66000
+TOTAL solved 10 wrong 179 ops 653235

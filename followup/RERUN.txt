@@ -1,0 +1,3 @@
+Rerun on 16 December 2026, same server, separate copy, by a second AI agent.
+rse2/experiments/run_rse2.py: 3080 rows, 0 differences (CPU time ignored).
+Equal-compute follow-up: identical.

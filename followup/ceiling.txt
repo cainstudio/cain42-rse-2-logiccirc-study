@@ -1,0 +1,15 @@
+rows shown Counter({8: 440})
+procedural: 200 tasks | smallest-circuit rule solves 10.0% | truth is strictly bigger than some fitting circuit in 70% | median number of smaller wrong circuits 2 of 255
+hand-written (same 24 in every seed): 24 tasks | smallest-circuit rule solves 13.8% | truth is strictly bigger than some fitting circuit in 75% | median number of smaller wrong circuits 2 of 255
+all 440 as RSE-2 scored them: 440 tasks | smallest-circuit rule solves 12.1% | truth is strictly bigger than some fitting circuit in 73% | median number of smaller wrong circuits 2 of 255
+LC_BASE_FIRSTFIT solved 9.318181818181818 % fitted the shown rows 80.9090909090909 %
+LC_BITPACK_MM solved 9.090909090909092 % fitted the shown rows 62.04545454545455 %
+LC_BITPACK_MM_META solved 8.863636363636363 % fitted the shown rows 62.04545454545455 %
+
+new seeds 1001-1020, 400 procedural tasks: solved % by number of extra rows asked for
+extra rows            0      1      2      3      4      5      6      7      8
+random              9.3   19.5   32.8   48.5   63.3   75.6   86.9   94.3  100.0
+split               9.3   18.0   33.5   57.2   75.9   87.5   93.2   97.1  100.0
+extra 2: split better on 12 of 20 seeds, worse on 8
+extra 3: split better on 17 of 20 seeds, worse on 3
+extra 4: split better on 17 of 20 seeds, worse on 2

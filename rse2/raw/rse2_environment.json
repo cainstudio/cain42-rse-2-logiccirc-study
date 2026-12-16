@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-16T12:20:08Z",
+  "seeds": [
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150
+  ],
+  "op_budget": 3000,
+  "wall_s": 68.66891077905893,
+  "files": {
+    "domains.py": "2834d6961dd9a8595828593200d68f4286d84190a983262786991f95bb2c5ff9",
+    "base_v13_engine.py": "fffa4c6528ed15007bde7838a4ec1c740b3b96a464d15f8d2b40443115d3ccef",
+    "rse2_engine.py": "7e6f4d2e2bd2937be227de0ca3045d789eb79bd6a610efe75a57a64b1545f5aa",
+    "run_rse2.py": "6b67db92881e9c809ab6b5d1982049b49ebbf6f50e3fdd301cbc61f697c069ba"
+  }
+}
