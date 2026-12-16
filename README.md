@@ -52,6 +52,8 @@ In 73% of tasks, at least one wrong circuit is smaller than the true one. So an 
 
 **Asking for evidence helps.** On 400 new tasks, the solver could ask for extra rows. With three, choosing the rows on which small circuits disagree most solved 57.2%, against 48.5% for random rows (better on 17 of 20 seeds). With one extra row it was slightly worse. This makes the task easier, so do not compare it with the scores above. Details: [followup/REPORT.md](followup/REPORT.md).
 
+**Can the engine learn to choose? Not this way.** We let it learn which gates are common from practice puzzles, then tested it on puzzle families it had not seen. It picked the right circuit in 11.6% of puzzles, against 12.0% for the same rule without learning and 9.8% for picking a smallest circuit. Development only. Details: [followup/chooser/REPORT.md](followup/chooser/REPORT.md).
+
 ## Read these limits
 1. **The plan was not published beforehand.** File times on our server show it was written about four minutes before the results, but outsiders cannot check that. Treat RSE-2 as exploratory. The follow-up had no plan at all.
 2. **"Fewer wrong answers" is not better judgement.** RSE-2's report calls H1b supported. That test was not in the plan, and the new search mainly answered fewer tasks (62% against 81%) and got no more right.

@@ -1,0 +1,15 @@
+within one seed: 0 of 4000 held-out answers also occur in that seed's practice
+split 1: 600 tasks, smallest 5.9, equal weights 11.8, learned 11.5
+split 2: 600 tasks, smallest 12.4, equal weights 14.2, learned 14.3
+split 3: 600 tasks, smallest 11.0, equal weights 13.3, learned 11.7
+split 4: 600 tasks, smallest 6.8, equal weights 13.5, learned 15.2
+split 5: 600 tasks, smallest 14.4, equal weights 14.7, learned 12.7
+split 6: 600 tasks, smallest 6.2, equal weights 3.0, learned 3.8
+split 7: 600 tasks, smallest 5.3, equal weights 2.8, learned 3.3
+split 8: 600 tasks, smallest 8.3, equal weights 12.0, learned 9.0
+split 9: 600 tasks, smallest 14.9, equal weights 21.3, learned 21.0
+split 10: 600 tasks, smallest 12.9, equal weights 13.0, learned 13.0
+smallest        mean 9.8%
+equal weights   mean 12.0%
+learned         mean 11.6%
+learned better than equal weights on 4 of 10 splits, worse on 5
